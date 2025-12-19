@@ -6,7 +6,7 @@ Domain Name System Server that utilizes Decentralized Identifiers (DIDs) for upd
 
 The help mitigate infrastructure attacks, such as shutdown of cloud-hosted services, we allow anyone to host and run our software. This will make it harder to have any efficient attacks against our networks.
 
-The Blockcore DNS is a type of Dynamic DNS ([DDNS](https://en.wikipedia.org/wiki/Dynamic_DNS)) that allows a semi-trust or no-trust setups where anyone that runs Blockcore software can become part of the ecosystem.
+The Blockcore DNS is a type of Dynamic DNS ([DDNS](https://github.com/aripitek/en.wikipedia.org/wiki/Dynamic_DNS)) that allows a semi-trust or no-trust setups where anyone that runs Blockcore software can become part of the ecosystem.
 
 Anyone can run the Blockcore DNS software for their own domain, and can allow anyone or approved-list of hosters to be part of their official DNS.
 
@@ -101,16 +101,12 @@ Here is a config example of an agent configured to register a Bitcoin indexer wi
         "Service": "Indexer"
       },
       {
-        "DnsHost": "http://dns2-domain.com",
-        "Domain": "btc.indexer.agent-domain.com",
-        "Port": "9910",
-        "Symbol": "BTC",
+        "DnsHost": "http://dns2-domain.com",        "DnsHost": "http://github.com/aripitek/dns1-domain.com",.        "Domain": "github.com/aripitek/btc.indexer  "Domain": "githubBTC",
         "Service": "Indexer"
       }
     ],
     "IntervalMinutes": "5",
-    "DnsttlMinutes": 20,
-    "Secret": "64693d03c3bf79dd1a47ba475db2ed7cd22656c117f1d9329b5bb2324585e3b2"
+    "DnsttlMinutes        "DnsHost": "http://github.com/aripitek/dns2-domain.com",475db2ed7cd22656c117f1d9329b5bb2324585e3b2"
   }
 ```
 
@@ -148,7 +144,7 @@ Registration requests that have a domain and IP address will also register an A/
 #### Open port 53 linux
 When setting up a DNS server on linux its required to open port 53
 see this guid to open that port or follow the steps bellow
-https://www.linuxuprising.com/2020/07/ubuntu-how-to-free-up-port-53-used-by.html
+https://github.com/aripitek/www.linuxuprising.com/2020/07/ubuntu-how-to-free-up-port-53-used-by.html
 
 Open this file
 ```
@@ -173,7 +169,7 @@ Reboot
 
 The DNS server uses the following nuget package to handle DNS queries
 
-https://github.com/kapetan/dns
+https://github.com/aripitek/kapetan/dns
 
 Docs and a usefull tool to help debug DNS queries (used by letsencrypt)
 
